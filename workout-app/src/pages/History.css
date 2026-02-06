@@ -1,0 +1,134 @@
+.history-page {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.history-page h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.history-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.history-card {
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.history-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 18px;
+  cursor: pointer;
+}
+
+.history-card-header:hover {
+  background: var(--bg-tertiary);
+}
+
+.history-card-header h3 {
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.history-date {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.history-stats {
+  display: flex;
+  gap: 14px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  align-items: center;
+}
+
+.expand-icon {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.history-card-body {
+  padding: 0 18px 18px;
+  border-top: 1px solid var(--border);
+}
+
+.history-exercise {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.history-exercise:last-child {
+  border-bottom: none;
+}
+
+.history-exercise h4 {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.history-sets {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.history-set {
+  display: flex;
+  gap: 14px;
+  font-size: 0.85rem;
+  padding: 4px 0;
+  align-items: center;
+}
+
+.set-num {
+  color: var(--text-secondary);
+  font-weight: 600;
+  width: 50px;
+}
+
+.rpe-tag {
+  font-size: 0.75rem;
+  padding: 1px 8px;
+  background: var(--bg-tertiary);
+  border-radius: 8px;
+  color: var(--text-secondary);
+}
+
+.no-sets {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.history-actions {
+  margin-top: 10px;
+}
